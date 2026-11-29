@@ -1,26 +1,36 @@
-require("treesitter")
-vim.cmd("syntax enable")
-vim.lsp.enable({
-    "clangd",
-    "lua_ls",
-    "pyright",
-    "jdtls",
+local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
+vim.opt.rtp:prepend(lazypath)
+
+require("lazy").setup({
+    {
+        "nvim-treesitter/nvim-treesitter",
+        build = ":TSUpdate",
+    },
+    {
+        "echasnovski/mini.pairs",
+        version = false,
+        config = function()
+            require("mini.pairs").setup()
+        end,
+    },
 })
 
-vim.opt.tabstop = 4 -- Display width of a tab
-vim.opt.shiftwidth = 4 -- Indentation width
-vim.opt.softtabstop = 4 -- Number of spaces inserted/deleted with Tab/Backspace
-vim.opt.smartindent = true
+vim.api.nvim_create_autocmd("FileType", {
+    callback = function(args)
+        vim.treesitter.start(args.buf)
+    end,
+})
 
--- Move lines up/down with alt+k and alt+j
--- Normal mode
-vim.keymap.set("n", "<A-j>", ":m .+1<CR>==", { silent = true })
-vim.keymap.set("n", "<A-k>", ":m .-2<CR>==", { silent = true })
 
--- Visual mode
-vim.keymap.set("v", "<A-j>", ":m '>+1<CR>gv=gv", { silent = true })
-vim.keymap.set("v", "<A-k>", ":m '<-2<CR>gv=gv", { silent = true })
+vim.cmd.colorscheme("habamax")
 
--- Insert mode
-vim.keymap.set("i", "<A-j>", "<Esc>:m .+1<CR>==gi", { silent = true })
-vim.keymap.set("i", "<A-k>", "<Esc>:m .-2<CR>==gi", { silent = true })
+vim.opt.number = true
+vim.opt.expandtab = true
+vim.opt.shiftwidth = 4
+vim.opt.tabstop = 4
+
+vim.keymap.set("n", "<M-j>", ":m .+1<CR>==", { silent = true })
+vim.keymap.set("n", "<M-k>", ":m .-2<CR>==", { silent = true })
+
+vim.keymap.set("v", "<M-j>", ":m '>+1<CR>gv=gv", { silent = true })
+vim.keymap.set("v", "<M-k>", ":m '<-2<CR>gv=gv", { silent = true })

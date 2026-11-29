@@ -27,6 +27,7 @@ local mainMod     = "SUPER" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/configuring/core/binds/ for more
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
+hl.bind("PRINT", hl.dsp.exec_cmd("grim"))
 
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd(browser))                        -- open browser
 hl.bind(mainMod .. " + L", hl.dsp.window.fullscreen({ action = "toggle" })) -- fullscreen

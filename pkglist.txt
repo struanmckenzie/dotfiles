@@ -12,6 +12,7 @@ dunst
 efibootmgr
 firefox
 flatpak
+gimp
 git
 gnome-themes-extra
 grim
@@ -21,7 +22,9 @@ hypridle
 hyprland
 hyprlock
 hyprpaper
+hyprpicker
 hyprpolkitagent
+hyprshot
 hyprsunset
 intel-ucode
 jdtls
@@ -48,6 +51,7 @@ pipewire-alsa
 pipewire-pulse
 polkit-kde-agent
 pyright
+qbittorrent
 reflector
 rhythmbox
 sddm

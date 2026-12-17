@@ -53,7 +53,7 @@
         "format-ethernet": "ethernet",
         "format-disconnected": "Offline",
 		"tooltip": false,
-		"format-alt": "{ipaddr}",
+		"format-alt": "IP {ipaddr}",
 		"on-click-middle": "nm-connection-editor"
     },
 

@@ -1,4 +1,5 @@
 alsa-utils
+android-tools
 ark
 base
 base-devel
@@ -44,18 +45,21 @@ networkmanager
 noto-fonts
 nvidia-open-lts
 openbsd-netcat
+openvpn
 os-prober
 pavucontrol
 pipewire
 pipewire-alsa
 pipewire-pulse
 polkit-kde-agent
+proton-vpn-gtk-app
 pyright
 qbittorrent
 reflector
 rhythmbox
 sddm
 sudo
+systemd-resolvconf
 tailscale
 thunar
 tree
@@ -66,6 +70,7 @@ ttf-ubuntu-font-family
 udiskie
 usbutils
 waybar
+wireguard-tools
 wireplumber
 wl-clipboard
 woff2-font-awesome

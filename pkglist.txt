@@ -47,6 +47,7 @@ nvidia-open-lts
 openbsd-netcat
 openvpn
 os-prober
+otf-ipaexfont
 pavucontrol
 pipewire
 pipewire-alsa
